@@ -1,0 +1,24 @@
+export const categories = ["All", "Text & Chat", "Image", "Video", "Audio", "Developer", "Research", "Design", "Productivity", "3D"];
+
+export const models = [
+  { name:"ChatGPT", provider:"OpenAI", category:"Text & Chat", icon:"✳", color:"mint", price:"Free + paid", featured:true, description:"An adaptable AI assistant for writing, analysis, brainstorming and everyday problem-solving.", url:"https://chatgpt.com/" },
+  { name:"Claude", provider:"Anthropic", category:"Text & Chat", icon:"✦", color:"sand", price:"Free + paid", featured:true, description:"A thoughtful assistant for writing, document work, research and complex reasoning.", url:"https://claude.ai/" },
+  { name:"Gemini", provider:"Google", category:"Text & Chat", icon:"✧", color:"blue", price:"Free + paid", featured:true, description:"Google's AI assistant for research, planning, writing and multimodal tasks.", url:"https://gemini.google.com/" },
+  { name:"Perplexity", provider:"Perplexity AI", category:"Research", icon:"⌕", color:"blue", price:"Free + paid", featured:true, description:"An answer engine for exploring questions and discovering information with linked sources.", url:"https://www.perplexity.ai/" },
+  { name:"Midjourney", provider:"Midjourney", category:"Image", icon:"✺", color:"sand", price:"Paid plans", featured:true, description:"An image-generation platform for expressive visual concepts and creative exploration.", url:"https://www.midjourney.com/" },
+  { name:"Adobe Firefly", provider:"Adobe", category:"Image", icon:"✳", color:"peach", price:"Free credits + paid", description:"Generative creative tools integrated with Adobe's design ecosystem.", url:"https://firefly.adobe.com/" },
+  { name:"FLUX", provider:"Black Forest Labs", category:"Image", icon:"◈", color:"mint", price:"Varies by provider", description:"A family of text-to-image models available through supported platforms.", url:"https://blackforestlabs.ai/" },
+  { name:"Ideogram", provider:"Ideogram", category:"Image", icon:"▧", color:"blue", price:"Free + paid", description:"An image-generation platform with a focus on composition and text rendering.", url:"https://ideogram.ai/" },
+  { name:"Runway", provider:"Runway", category:"Video", icon:"▶", color:"peach", price:"Free credits + paid", description:"Creative AI tools for video generation and editing workflows.", url:"https://runwayml.com/" },
+  { name:"Kling AI", provider:"Kuaishou", category:"Video", icon:"▷", color:"blue", price:"Free + paid options", description:"AI video creation tools for generating motion from prompts and images.", url:"https://klingai.com/" },
+  { name:"Sora", provider:"OpenAI", category:"Video", icon:"◉", color:"mint", price:"Plan dependent", description:"Video generation capabilities from OpenAI; availability depends on plan and region.", url:"https://sora.com/" },
+  { name:"Pika", provider:"Pika", category:"Video", icon:"◌", color:"sand", price:"Free + paid options", description:"AI video creation tools for expressive short-form visual concepts.", url:"https://pika.art/" },
+  { name:"ElevenLabs", provider:"ElevenLabs", category:"Audio", icon:"≋", color:"peach", price:"Free + paid", description:"AI voice generation and audio tools for creators and businesses.", url:"https://elevenlabs.io/" },
+  { name:"Suno", provider:"Suno", category:"Audio", icon:"♫", color:"sand", price:"Free + paid", description:"A platform for creating music from text-based descriptions.", url:"https://suno.com/" },
+  { name:"GitHub Copilot", provider:"GitHub", category:"Developer", icon:"⌘", color:"blue", price:"Free + paid plans", description:"An AI coding assistant integrated into supported development environments.", url:"https://github.com/features/copilot" },
+  { name:"Cursor", provider:"Anysphere", category:"Developer", icon:"▤", color:"mint", price:"Free + paid plans", description:"An AI-focused code editor designed to support software development.", url:"https://cursor.com/" },
+  { name:"Hugging Face", provider:"Hugging Face", category:"Research", icon:"◡", color:"sand", price:"Free + paid", description:"A community and platform for discovering machine-learning models and demos.", url:"https://huggingface.co/" },
+  { name:"Canva Magic Studio", provider:"Canva", category:"Design", icon:"✿", color:"peach", price:"Free + paid", description:"AI-assisted design and content tools inside Canva.", url:"https://www.canva.com/magic-studio/" },
+  { name:"Notion AI", provider:"Notion", category:"Productivity", icon:"▣", color:"blue", price:"Plan dependent", description:"AI features for writing, summarizing and working with information in Notion.", url:"https://www.notion.com/product/ai" },
+  { name:"Meshy", provider:"Meshy", category:"3D", icon:"⬡", color:"mint", price:"Free credits + paid", description:"AI tools for creating 3D assets from text and image inputs.", url:"https://www.meshy.ai/" }
+];
